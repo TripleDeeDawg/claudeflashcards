@@ -46,3 +46,4 @@ React Native (Expo) flashcard app with strict dark mode, dynamic SM-2 SRS, and F
 - @gorhom/bottom-sheet, react-native-draggable-flatlist, lucide-react-native, expo-haptics
 # claudeflashcards
 # claudeflashcards
+# claudeflashcards
